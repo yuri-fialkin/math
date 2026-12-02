@@ -1,0 +1,19 @@
+{
+  "base64_line_length": 76,
+  "binary_chunk_size": 6291456,
+  "chunks": [
+    {
+      "decoded_size": 359,
+      "encoded_sha256": "fb3c9dfbf835df7a2288e839c7f32fa70b05beb7483c3a79c80426d8b869b190",
+      "encoded_size": 487,
+      "file": "chunks/chunk-000001.b64",
+      "index": 1
+    }
+  ],
+  "encoding": "base64",
+  "encrypted_sha256": "27a76ab9154edf3b5ee1f38ccae433f95f793d0f75f9a961f3ae5cc052a15d4d",
+  "encrypted_size": 359,
+  "format": "encrypted-data-chunks",
+  "manifest_hmac": "eec50543c2c4c967d6a1f561fcb3952bbfb73b34393d2af8edc90fa8e20d77e8",
+  "version": 2
+}
