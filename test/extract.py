@@ -146,7 +146,7 @@ def _load_manifest(base_directory: Path) -> dict[str, object]:
 
 
 def _decode_base64_lines(encoded: bytes) -> bytes:
-    if not encoded.endswith(b"\n") or b"\r" in encoded:
+    if not encoded.endswith(b"\n"):
         raise ArchiveError("a chunk has invalid Base64 line endings")
     lines = encoded[:-1].split(b"\n")
     if not lines or not 0 < len(lines[-1]) <= BASE64_LINE_LENGTH:
@@ -159,6 +159,16 @@ def _decode_base64_lines(encoded: bytes) -> bytes:
         raise ArchiveError("a chunk contains invalid Base64 data") from exc
 
 
+def _canonicalize_base64_line_endings(encoded: bytes) -> bytes:
+    """Accept consistent LF or CRLF and return the canonical LF representation."""
+    if b"\r" not in encoded:
+        return encoded
+    content_without_crlf = encoded.replace(b"\r\n", b"")
+    if b"\r" in content_without_crlf or b"\n" in content_without_crlf:
+        raise ArchiveError("a chunk has mixed or invalid Base64 line endings")
+    return encoded.replace(b"\r\n", b"\n")
+
+
 def _assemble_container(
     base_directory: Path, manifest: dict[str, object], destination: Path
 ) -> None:
@@ -168,9 +178,9 @@ def _assemble_container(
             chunk_path = base_directory / str(chunk["file"])
             if chunk_path.is_symlink() or not chunk_path.is_file():
                 raise ArchiveError("a required chunk is missing or is not a regular file")
-            if chunk_path.stat().st_size != chunk["encoded_size"]:
-                raise ArchiveError("a chunk has an unexpected encoded size")
-            encoded = chunk_path.read_bytes()
+            encoded = _canonicalize_base64_line_endings(chunk_path.read_bytes())
+            if len(encoded) != chunk["encoded_size"]:
+                raise ArchiveError("a chunk has an unexpected canonical encoded size")
             if hashlib.sha256(encoded).hexdigest() != chunk["encoded_sha256"]:
                 raise ArchiveError("a chunk failed its encoded hash check")
             decoded = _decode_base64_lines(encoded)

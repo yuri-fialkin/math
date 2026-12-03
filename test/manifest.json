@@ -4,16 +4,16 @@
   "chunks": [
     {
       "decoded_size": 359,
-      "encoded_sha256": "fb3c9dfbf835df7a2288e839c7f32fa70b05beb7483c3a79c80426d8b869b190",
+      "encoded_sha256": "d0fe396dcc97047ded7a2fc1b856f296e4f19fad3e55628d0a0dbb87ddffddb3",
       "encoded_size": 487,
       "file": "chunks/chunk-000001.b64",
       "index": 1
     }
   ],
   "encoding": "base64",
-  "encrypted_sha256": "27a76ab9154edf3b5ee1f38ccae433f95f793d0f75f9a961f3ae5cc052a15d4d",
+  "encrypted_sha256": "ac662f96e74197a0333c5d388a4ccd511dab770f496413aaa535534398ce02b6",
   "encrypted_size": 359,
   "format": "encrypted-data-chunks",
-  "manifest_hmac": "eec50543c2c4c967d6a1f561fcb3952bbfb73b34393d2af8edc90fa8e20d77e8",
+  "manifest_hmac": "e164c42740b2f7970c7aaba5434c4c8e3a376b92c12572c825fd11563a8f4846",
   "version": 2
 }

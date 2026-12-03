@@ -31,5 +31,9 @@ is wrong or any published data was modified.
 - `extract.py.lock` - locked Python dependencies.
 - `manifest.json` - authenticated archive and chunk metadata.
 - `chunks/` - encrypted archive chunks encoded as 76-column Base64 text.
+- `.gitattributes` - prevents Git from changing authenticated chunk line endings.
+
+The extractor also accepts chunks checked out with consistent Windows CRLF line
+endings and normalizes them to canonical LF before validation.
 
 `password.txt` is intentionally excluded and must never be committed.
