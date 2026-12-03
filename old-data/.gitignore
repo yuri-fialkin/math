@@ -1,0 +1,14 @@
+# Secrets and restored plaintext must never be committed here.
+/password.txt
+/data/
+/restored/
+
+# uv and Python runtime files
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Temporary generation and extraction files
+*.tmp
+*.partial
+/.publish-*/

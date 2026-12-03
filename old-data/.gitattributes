@@ -1,0 +1,2 @@
+# Chunk sizes and hashes cover exact bytes; never convert their LF endings.
+*.b64 -text

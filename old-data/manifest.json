@@ -1,0 +1,257 @@
+{
+  "base64_line_length": 76,
+  "binary_chunk_size": 6291456,
+  "chunks": [
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "9e9181394f12ffbcf7a6387db057b2343ade486db615ebe266154eb2f3a0fd24",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000001.b64",
+      "index": 1
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "debee4490ebe394a65edcb8ee7a948ba2752a37543d8793d7ee82dadeaa911ec",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000002.b64",
+      "index": 2
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "69151e56aae3b0108bd94dee53792be59d079a99a676a0bbb96cba2c93fe716f",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000003.b64",
+      "index": 3
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "bdab2296813d8fff3ec3471d54e837741d0d26e36daaddc1a681e8d2dc96c1d3",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000004.b64",
+      "index": 4
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "7d5936b2de9eabbfb95013690bdf55caaa958bd11c638874deb5178f83b4f267",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000005.b64",
+      "index": 5
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "fd9957247ab1f9dac731acb56c3d53cfb8b7a61d680e3b063a5e721bba3fc27e",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000006.b64",
+      "index": 6
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "f163de691d29cc557a605849b3a2f89be6ac90561da2148dfea11cc779cbc3e5",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000007.b64",
+      "index": 7
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "fcd647bc7e876da485a9d88dd1bd39680427f8d8d417dd83130ae806563ce152",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000008.b64",
+      "index": 8
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "1cff079289e25afc6ec14af2d3a63f2f7a827bdd45e81097a2308b67b602fe28",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000009.b64",
+      "index": 9
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "ffb5d4b8d324152385f1112e3651ecec67951d1a0569ab4a1f72ea4bd2d719a0",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000010.b64",
+      "index": 10
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "c368531c58d1a9bb9f03e40e5e14e955e437cd49b447e13136c9eab7c6cbd4e3",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000011.b64",
+      "index": 11
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "5b18c4c3ab78b32a9f9a7ad5a06a3668e29d6c29cbed9acb67c0698a598d070f",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000012.b64",
+      "index": 12
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "3ed1f90e8b5e27102c326634bca73a40110eed6d41da8c60504b6970187f3e0e",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000013.b64",
+      "index": 13
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "1451a34cb36fcefdfbc57e6b80d2e5b9be67031499f5707730cc034d4d128f99",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000014.b64",
+      "index": 14
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "383d818813a855b1b7855b4d5a7672efb828793c4777aca3f7e44da8a8458947",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000015.b64",
+      "index": 15
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "a5c3e9f78ade72a1418eed4acfe0490191ce18a034ed3eebfa23cd473b0913b9",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000016.b64",
+      "index": 16
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "e5edf1ba4523efe81a9d444349adddfae27232481754142403a2a9845f7625a2",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000017.b64",
+      "index": 17
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "192b22d09cc69b04c11b509a604ae7fda8dc885f9e88382a7fd940a9ed68a3c4",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000018.b64",
+      "index": 18
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "637732109d154508b65e9b4a41c340371aa76d078d4df8eb84e3780528a2f60f",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000019.b64",
+      "index": 19
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "b42dd1493af46e009cf696b2ed67df1462c3d9ed82f901be8dbc7f9ca64ea696",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000020.b64",
+      "index": 20
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "b21a169ad4c1cdd053e2c2e24ad11c7bdac8abd907f5d233b88ee89a00eba4bb",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000021.b64",
+      "index": 21
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "39f0718b4f1e9fbe0192b62ea91fadb60e97b58e70b593a9a885d050a6e1a9b6",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000022.b64",
+      "index": 22
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "fd2a952824df47ffc8b3dcfef5770655cfe42996cccb79afb3fb639284fee5cd",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000023.b64",
+      "index": 23
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "529126f26b0c0e27af5b11315cb80dbaf2d35e252bb37bcf85b8cc0b1d83a86d",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000024.b64",
+      "index": 24
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "98348a86b8c66ade0e28d5d007f1045e10de748da5c3a45aae30117bcd4b152a",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000025.b64",
+      "index": 25
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "7e24792592793792378233ca41f0112c32d56cd8c7f777d4b2d0b1b46b1e8ad4",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000026.b64",
+      "index": 26
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "04861be998d715cd0eb7bfa45d2ec27ce83729dc9cb2e80d724f53bb610c2b16",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000027.b64",
+      "index": 27
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "a49de9cd470e4c01f537f536b959005edf204d1969e7147e1d9ba4b97c2ecc12",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000028.b64",
+      "index": 28
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "4cd7cef17baa6f510e8529cec3214fc73c1a45cdd731b718ec60a4472c423dc7",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000029.b64",
+      "index": 29
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "086e15319d66ccd1c794926cee165058c9a2920722e3a0680b9810fb9f793bb3",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000030.b64",
+      "index": 30
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "55ef947f49d917b173a613bdb74d3f65827286e2125d1ad41bf9d2b938bfcf98",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000031.b64",
+      "index": 31
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "ecc055ae2dc660c39483eae85ad3b1249ee19fa88c65e5b4904901a71733b5a8",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000032.b64",
+      "index": 32
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "01b73f073542ba5d5c8acee20b7f66fd61e0ba615199b7caf975b7f9e946521b",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000033.b64",
+      "index": 33
+    },
+    {
+      "decoded_size": 6291456,
+      "encoded_sha256": "22f33a691c09fee5a7e14c9f514698ff8564ade93bed1c4f47885b8b842098f0",
+      "encoded_size": 8498985,
+      "file": "chunks/chunk-000034.b64",
+      "index": 34
+    },
+    {
+      "decoded_size": 5820993,
+      "encoded_sha256": "b63f4d2ab48573f74511c2a74246d67a31120c514a241663bc8135699f44961e",
+      "encoded_size": 7863447,
+      "file": "chunks/chunk-000035.b64",
+      "index": 35
+    }
+  ],
+  "encoding": "base64",
+  "encrypted_sha256": "fd759cf09e585f8e5b7562987a87d1bd1914974a7b0827024d8fc2ed557dc5b3",
+  "encrypted_size": 219730497,
+  "format": "encrypted-data-chunks",
+  "manifest_hmac": "0d0c35c26fccf868b3420ca0fb28c94ceef046fd738eb1242438d71493594276",
+  "version": 2
+}
